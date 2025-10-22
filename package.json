@@ -4,7 +4,7 @@
   "description": "A modern, responsive e-commerce application built with React and TypeScript",
   "private": true,
   "author": "Your Name",
-  "homepage": "https://your-username.github.io/ecommerce-catalog",
+  "homepage": "",
   "repository": {
     "type": "git",
     "url": "https://github.com/your-username/ecommerce-catalog.git"
